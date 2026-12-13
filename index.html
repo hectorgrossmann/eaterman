@@ -1,1 +1,123 @@
-<!DOCTYPE html><html><body><h1>Eaterman</h1><p><a href='play/'>Jouer</a></p></body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Eaterman — labyrinthe, orbes et fantômes. Joue et installe l'app sur PC ou mobile." />
+  <meta name="theme-color" content="#071018" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Eaterman" />
+  <title>Eaterman</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="top__brand" href="#top">Eaterman</a>
+    <nav class="top__nav" aria-label="Principal">
+      <a href="#modes">Modes</a>
+      <a href="play/index.html">Jouer</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Présentation">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/eaterman-hero.jpg" alt="" width="1920" height="1080" />
+        <div class="hero__veil"></div>
+        <div class="hero__scan"></div>
+      </div>
+      <div class="hero__copy">
+        <p class="hero__brand">Eaterman</p>
+        <h1 class="hero__title">Mange. Fuis. Survive.</h1>
+        <p class="hero__lead">Joue en ligne depuis n'importe quel appareil — pas besoin de ce PC.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="play/index.html">Jouer maintenant</a>
+          <a class="btn btn--ghost" href="installer.html">Installer l'app</a>
+        </div>
+        <p class="launch-status" data-install-hint>Sur le téléphone ou le PC où tu veux l'app : ouvre Installer, puis valide.</p>
+      </div>
+      <div class="hero__chase" aria-hidden="true">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="muncher"></span>
+        <span class="ghost ghost--cyan"></span>
+        <span class="ghost ghost--pink"></span>
+      </div>
+    </section>
+
+    <section class="modes" id="modes">
+      <div class="section-head">
+        <h2>Quatre façons de jouer</h2>
+        <p>Du parcours classique aux arènes classées, choisis ton rythme.</p>
+      </div>
+      <ul class="modes__list">
+        <li>
+          <h3>Classique</h3>
+          <p>Orbes, vies et fantômes. La chasse pure dans le labyrinthe.</p>
+        </li>
+        <li>
+          <h3>Créatif</h3>
+          <p>Construis tes niveaux, publie-les et rejoue ceux de la communauté.</p>
+        </li>
+        <li>
+          <h3>Classé</h3>
+          <p>Affronte bots et arènes pour monter au classement.</p>
+        </li>
+        <li>
+          <h3>Concours local</h3>
+          <p>Défie tes amis sur la même machine, score après score.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="features">
+      <div class="section-head">
+        <h2>Ce qui tourne dans le labyrinthe</h2>
+        <p>Skins, musiques pixel, quêtes et gadgets pour tenir une partie de plus.</p>
+      </div>
+      <div class="features__grid">
+        <article>
+          <h3>App installable</h3>
+          <p>Ajoute Eaterman sur l'écran d'accueil Android, iPhone ou un autre PC.</p>
+        </article>
+        <article>
+          <h3>Mobile &amp; PC</h3>
+          <p>Pad tactile, swipe ou clavier : ça marche hors de ce PC.</p>
+        </article>
+        <article>
+          <h3>Hors ligne</h3>
+          <p>Une fois installée, l'app garde le labyrinthe même sans réseau.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="play" id="jouer">
+      <div class="play__panel">
+        <h2>Sur un autre appareil</h2>
+        <p>Sur un autre appareil, ouvre le lien public ci-dessous (évite 127.0.0.1 — ça ne marche que sur ce PC).</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="play/index.html">Ouvrir le jeu</a>
+          <a class="btn btn--ghost" href="installer.html">Installer l'app</a>
+        </div>
+        <pre class="play__code" tabindex="0"><code>https://celector.github.io/pacman/</code></pre>
+        <p class="play__note">Version complète Python (Pygame) : <a href="https://github.com/celector/pacman">celector/pacman</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p><span class="foot__brand">Eaterman</span> — jeu de labyrinthe, web &amp; Pygame</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="install.js"></script>
+</body>
+</html>
