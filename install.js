@@ -24,7 +24,7 @@
 
   function isCdnHost() {
     const h = location.hostname;
-    return h.includes("jsdelivr") || h.includes("githack") || h.includes("githubusercontent");
+    return h.includes("jsdelivr") || h.includes("githubusercontent");
   }
 
   function setHint(text) {
@@ -42,7 +42,7 @@
       return "L'installation nécessite HTTPS. Ouvre le lien public (pas un fichier local).";
     }
     if (isCdnHost()) {
-      return "Pour installer l'app, ouvre https://hectorgrossmann.github.io/eaterman/installer.html (pas le lien CDN).";
+      return "Pour installer l'app, ouvre https://raw.githack.com/hectorgrossmann/eaterman/main/installer.html puis « Open the page ».";
     }
     if (isIos()) {
       return "iPhone / iPad : touche Partager puis « Sur l'écran d'accueil ».";
@@ -83,8 +83,8 @@
       return;
     }
     if (isCdnHost()) {
-      setHint("CDN : installation bloquée. Ouvre https://hectorgrossmann.github.io/eaterman/installer.html");
-      location.href = "https://hectorgrossmann.github.io/eaterman/installer.html";
+      setHint("Ouvre la page d'installation publique, puis « Open the page ».");
+      location.href = "https://raw.githack.com/hectorgrossmann/eaterman/main/installer.html";
       return;
     }
     if (deferredPrompt) {
@@ -113,7 +113,7 @@
   if ("serviceWorker" in navigator && isSecureContextOk() && !isCdnHost()) {
     navigator.serviceWorker.register("./sw.js").catch((err) => {
       console.warn("SW", err);
-      setHint("Service worker indisponible : " + (err && err.message ? err.message : "erreur") + ". Réessaie sur github.io.");
+      setHint("Service worker indisponible : " + (err && err.message ? err.message : "erreur") + ".");
     });
   } else if (isCdnHost()) {
     setHint(defaultHint());
