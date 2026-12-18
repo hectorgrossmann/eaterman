@@ -1,4 +1,4 @@
-const CACHE = "eaterman-v7";
+const CACHE = "eaterman-v8";
 const ASSETS = [
   "./",
   "./index.html",
